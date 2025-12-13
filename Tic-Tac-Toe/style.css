@@ -1,0 +1,108 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+body {
+    background-color: #124559;
+    text-align: center;
+    color: #ffffc7;
+}
+
+h1 {
+    margin-top: 20px;
+    font-size: 2.5rem;
+}
+
+.container {
+    height: 62vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.game {
+    height: 60vmin;
+    width: 60vmin;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5vmin;
+    justify-content: center;
+    align-items: center;
+}
+
+.box {
+    height: 18vmin;
+    width: 18vmin;
+    background-color: #AEC3B0;
+    border: none;
+    border-radius: 1rem;
+    font-size: 8vmin;
+    color: #381D2A;
+    cursor: pointer;
+    transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+.box:hover {
+    background-color: #9bb4a0;
+    transform: scale(1.05);
+}
+
+.box:active {
+    transform: scale(0.97);
+}
+
+.main {
+    display: flex;
+    justify-content: center;
+    margin: 15px 0;
+}
+
+.msg-container {
+    height: 95px;
+    width: 220px;
+    background-color: #598392;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 6px;
+    border-radius: 1rem;
+    border: 1px solid rgba(0, 0, 0, 0.25);
+}
+
+#msg {
+    font-size: 1.2rem;
+}
+
+#new-btn {
+    padding: 6px;
+    background-color: #A5E6BA;
+    color: #381D2A;
+    border: none;
+    border-radius: 0.5rem;
+    cursor: pointer;
+}
+
+#new-btn:hover {
+    background-color: #8fd9a9;
+}
+
+#reset-btn {
+    margin-bottom: 20px;
+    padding: 1rem 2rem;
+    font-size: 1.1rem;
+    background-color: #191913;
+    color: #fff;
+    border-radius: 1rem;
+    border: none;
+    cursor: pointer;
+}
+
+#reset-btn:hover {
+    background-color: #000;
+}
+.hide{
+    display: none;
+}
