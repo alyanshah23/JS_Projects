@@ -1,0 +1,133 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: serif;
+}
+
+.bg {
+    background: linear-gradient(rgba(2, 32, 66, 0.329), rgba(2, 32, 66, 0.329)),
+        url('./images/mario-gogh-VBLHICVh-lI-unsplash.jpg');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 100vh;
+    padding-top: 30px;
+
+
+}
+
+.bg h1 {
+    font-size: 4vw;
+    text-align: center;
+    color: aliceblue;
+}
+
+.bg p {
+    font-size: 3vw;
+    text-align: center;
+    color: aliceblue;
+    margin-bottom: 10px;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1vw;
+    flex-wrap: wrap;
+}
+
+.userdata {
+    padding-top: 1%;
+    height: 420px;
+    width: 300px;
+    background-color: rgba(255, 255, 255, 0.24);
+    backdrop-filter: blur(2px);
+    color: black;
+    border-radius: 2%;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 2%;
+}
+
+.userdata h2 {
+    color: aliceblue;
+}
+
+.result {
+    height: 420px;
+    width: 300px;
+    background-color: aliceblue;
+    /* display: none; */
+
+}
+
+@media (max-width: 500px) {
+    .bg {
+        min-height: 160vh;
+        padding-bottom: 40px;
+    }
+}
+
+
+input {
+    width: 80%;
+    background-color: rgba(255, 255, 255, 0.527);
+    border: none;
+    height: 8%;
+    border: 2px solid rgba(255, 255, 255, 0.555);
+}
+
+textarea {
+    width: 80%;
+    background-color: rgba(255, 255, 255, 0.575);
+    height: 10%;
+    border: 2px solid rgba(255, 255, 255, 0.521);
+}
+
+.userdata button {
+    margin: 10px;
+    width: 60%;
+    height: 8%;
+    background-color: rgba(36, 97, 36, 0.849);
+    border: none;
+    color: white;
+    font: 1rem;
+}
+
+.userdata button:hover {
+    background-color: rgba(5, 5, 5, 0.849);
+}
+
+.result h2 {
+    color: black;
+    text-align: center;
+    font-size: 2.5rem;
+}
+
+.enl {
+    text-align: center;
+}
+
+.datacss {
+    margin-top: 20px;
+    margin-left: 10px;
+    font-size: 1.1rem;
+    color: #1d9c19;
+}
+
+.container2 P {
+    color: black;
+    font-size:1rem ;
+    text-align: left;
+    margin-left: 10px;
+}
+
+.container2 ul {
+    color: black;
+    font-size: 1rem;
+    text-align: left;
+    margin-left: 10px;
+}

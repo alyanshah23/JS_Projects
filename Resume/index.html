@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generate your Resume</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <div class="bg">
+        <h1>Create Your Perfect Resume Today </h1>
+        <p>Modern - Professional - Attractive</p>
+
+        <div class="container">
+            <div class="userdata">
+                <h2>Enter Your Details</h2>
+                <input id="name" type="text" placeholder="Enter Your Full Name">
+                <input id="email" type="email" placeholder="Enter Valid Email" >
+                <input id="phone" type="tel" placeholder="Enter Phone Number">
+                <input id="address" type="text" placeholder="Current Address">
+                <textarea id="summary" placeholder="Professional Summary"></textarea>
+                <textarea id="skills" placeholder="Skills"></textarea>
+                <textarea id="education" placeholder="Education"></textarea>
+                <textarea id="experience" placeholder="Experience"></textarea>
+                <button onclick="generate()">Click to Generate</button>
+            </div>
+            <div class="result">
+                <div class="container2">
+                    <h2 id="rname">Your Name</h2>
+                    <div class="enl" id="rContact">Email | Phone | Location</div>
+
+                    <div class="datacss">Summary</div>
+                    <p id="rSummary"></p>
+
+                    <div class="datacss">Skills</div>
+                    <ul id="rSkills"></ul>
+
+                    <div class="datacss">Education</div>
+                    <p id="rEducation"></p>
+
+                    <div class="datacss">Experience</div>
+                    <p id="rExperience"></p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+    <script src="./script.js"></script>
+</body>
+
+</html>
