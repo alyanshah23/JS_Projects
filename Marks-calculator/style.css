@@ -5,17 +5,18 @@
 }
 
 body {
-    background-color: skyblue;
+    background: linear-gradient(rgb(0, 73, 92), rgb(0, 90, 94), rgb(0, 63, 55));
     display: flex;
+    flex-wrap: wrap;
     justify-content: center;
     margin: 50px auto;
     width: auto;
-    height: auto;
     gap: 30px;
+    min-height: 100vh;
 
 }
 
-#markspercentage {
+#percentageform {
     width: 250px;
     height: 400px;
     border-radius: 10px;
@@ -26,6 +27,27 @@ body {
     align-items: center;
 }
 
+#percentageform label {
+    color: aliceblue;
+    font-size: 22px;
+    margin: 16px 10px;
+}
+
+#percentageform input {
+    padding: 10px;
+}
+#percentageform input:hover{
+    background-color: rgb(125, 165, 167);
+    border: 1px solid white;
+}
+#button {
+    background-color: rgba(6, 114, 30, 0.911);
+    padding: 15px;
+    border-radius: 10px;
+    border: none;
+    color: aliceblue;
+}
+
 #output {
 
     width: 250px;
@@ -34,6 +56,19 @@ body {
     background-color: cadetblue;
     display: flex;
     flex-direction: column;
-    justify-content: center;
     align-items: center
+}
+h1{
+    color: aliceblue;
+    margin: 20px 0px 20px 0px;
+}
+
+#percentage {
+    color: aliceblue;
+    margin: 70px 0px 50px 0px;
+  
+}
+
+#grade {
+    color: aliceblue;
 }
